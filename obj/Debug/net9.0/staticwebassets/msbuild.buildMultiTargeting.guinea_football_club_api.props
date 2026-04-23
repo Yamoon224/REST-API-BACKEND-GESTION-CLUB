@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\guinea_football_club_api.props" />
+</Project>
